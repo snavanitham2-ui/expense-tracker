@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box">
+    <h2>💰 My Expense Tracker</h2>
+    <h1 id="total">Total: ₹0</h1>
+    <input type="text" id="name" placeholder="Enna selavu? Ex: Food">
+    <input type="number" id="amount" placeholder="Amount ₹">
+    <select id="category">
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+      <option>Other</option>
+    </select>
+    <button onclick="addExpense()">Add Expense</button>
+    <ul id="list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
